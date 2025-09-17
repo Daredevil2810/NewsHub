@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun fetchNews() {
-        val apiKey = "853b69fa10dc405cb3a970bfd383fc74" // replace with your actual key
+        val apiKey = "Your API key" // replace with your actual key
 
         RetrofitInstance.api.getNews(
             query = "india",
