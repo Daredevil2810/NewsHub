@@ -4,12 +4,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
+    android:layout_marginLeft="22dp"
+    android:layout_marginRight="22dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
     app:cardCornerRadius="12dp"
     app:cardElevation="7dp"
     app:cardBackgroundColor="@android:color/white"
-    app:strokeColor="@color/gray_light"
-    app:strokeWidth="1dp"
+    app:strokeWidth="0dp"
     android:fitsSystemWindows="true">
 
     <LinearLayout
@@ -22,22 +24,25 @@
             android:id="@+id/imageView"
             android:layout_width="match_parent"
             android:layout_height="180dp"
-            android:scaleType="centerCrop"/>
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"/>
 
         <TextView
             android:id="@+id/titleTextView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="18sp"
+            android:textSize="16sp"
             android:textStyle="bold"
+            android:textColor="#212121"
             android:paddingTop="8dp"/>
 
         <TextView
             android:id="@+id/descTextView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="14sp"
-            android:paddingTop="4dp"/>
-
+            android:textSize="12sp"
+            android:textColor="#616161"
+            android:paddingTop="4dp"
+            android:lineSpacingExtra="1.8dp"/>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

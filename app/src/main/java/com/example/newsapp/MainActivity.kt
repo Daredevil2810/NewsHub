@@ -61,7 +61,7 @@ class MainActivity : AppCompatActivity() {
 
             override fun onFailure(call: Call<NewsResponse>, t: Throwable) {
                 Log.e("MainActivity", "Error fetching news", t)
-                Toast.makeText(this@MainActivity, "Error: ${t.message}", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this@MainActivity, "No Internet", Toast.LENGTH_SHORT).show()
                 swipeRefreshLayout.isRefreshing = false
             }
         })
